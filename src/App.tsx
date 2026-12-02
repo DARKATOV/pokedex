@@ -1,4 +1,5 @@
 import { Logo } from './components/Logo.tsx'
+import { Search } from './components/Search.tsx'
 import { useHashRoute } from './hooks/useHashRoute.ts'
 
 export default function App() {
@@ -9,6 +10,7 @@ export default function App() {
       <header className="topbar">
         <div className="wrap topbar-inner">
           <Logo />
+          <Search />
         </div>
       </header>
       <main id="main" className="wrap">
